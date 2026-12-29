@@ -9,7 +9,7 @@
 <style>text { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }</style>
 <rect width="1120" height="700" rx="18" fill="url(#bgGrad)" stroke="#DDD5C7" stroke-width="1.5"/>
 <text x="36" y="42" font-size="22" font-weight="700" fill="#1F3A5F">Provenances des aïeux — Branche Chamoux, Vautrot &amp; Perrin</text>
-<text x="36" y="64" font-size="13" fill="#5F6B7A">361 ancêtres &amp; repères · 8 départements · Cercles proportionnels aux actes localisés</text>
+<text x="36" y="64" font-size="13" fill="#5F6B7A">365 ancêtres &amp; repères · 8 départements · Cercles proportionnels aux actes localisés</text>
 <line x1="696" y1="84" x2="696" y2="672" stroke="#E0D9CE" stroke-width="1.2"/>
 <rect x="26" y="82" width="654" height="590" rx="14" fill="#EEF3F7" stroke="#D5DFE8" stroke-width="1"/>
 <g filter="url(#landShadow)">
@@ -58,13 +58,13 @@
   <title>Manche (50) — 8 ancêtre(s) : Charlotte Françoise Auvray, Gabriel Vimond, François Auvray, Henry Vimond, Margueritte Le Lièvre, Margueritte Le Prodhomme (+2 autres)</title>
   <circle class="dept-dot" cx="206.8" cy="222.3" r="10.2" fill="#2E6F52" fill-opacity="0.9" stroke="#FFFFFF" stroke-width="2"/>
 </g>
+<g class="dept-hit" data-dept="03" style="cursor:pointer">
+  <title>Allier (03) — 7 ancêtre(s) : Étienne Chamoux, Jean Chamoux, Jean Simonin, Françoise Chamoux, Gilberte Nevers, Jean Chamoux (+1 autres)</title>
+  <circle class="dept-dot" cx="419.5" cy="369.5" r="9.9" fill="#B4652A" fill-opacity="0.9" stroke="#FFFFFF" stroke-width="2"/>
+</g>
 <g class="dept-hit" data-dept="88" style="cursor:pointer">
   <title>Vosges (88) — 6 ancêtre(s) : Antoine Perrin, François Médard Lamard, Jean Baptiste Perrin, Marie Émée, Thérèse Noussot, Anne Cordier</title>
   <circle class="dept-dot" cx="502.8" cy="271.4" r="9.5" fill="#7C3F62" fill-opacity="0.9" stroke="#FFFFFF" stroke-width="2"/>
-</g>
-<g class="dept-hit" data-dept="03" style="cursor:pointer">
-  <title>Allier (03) — 3 ancêtre(s) : Étienne Chamoux, Jean Chamoux, Jean Simonin</title>
-  <circle class="dept-dot" cx="419.5" cy="369.5" r="8.4" fill="#B4652A" fill-opacity="0.9" stroke="#FFFFFF" stroke-width="2"/>
 </g>
 <g class="dept-hit" data-dept="10" style="cursor:pointer">
   <title>Aube (10) — 1 ancêtre(s) : Nicolas Ternoire</title>
@@ -103,7 +103,7 @@
 <g class="dept-hit dept-pill" data-dept="03" style="cursor:pointer">
   <rect x="124.0" y="426.0" width="128" height="34" rx="8" fill="#FFFFFF" fill-opacity="0.96" stroke="#B4652A" stroke-opacity="0.5" stroke-width="1.15"/>
   <text x="188.0" y="440.0" text-anchor="middle" font-size="11" font-weight="700" fill="#B4652A">Allier (03)</text>
-  <text x="188.0" y="454.0" text-anchor="middle" font-size="9.5" fill="#475569">3 anc. · Le Bouchaud</text>
+  <text x="188.0" y="454.0" text-anchor="middle" font-size="9.5" fill="#475569">7 anc. · Le Bouchaud</text>
 </g>
 <g class="dept-hit dept-pill" data-dept="10" style="cursor:pointer">
   <rect x="256.0" y="156.0" width="128" height="34" rx="8" fill="#FFFFFF" fill-opacity="0.96" stroke="#7C3F62" stroke-opacity="0.5" stroke-width="1.15"/>
@@ -152,21 +152,21 @@
 <text x="733" y="372" font-size="10" fill="#5F6B7A">Beauchamps, Le Mesnil-Amand</text>
 <text x="1080" y="381" text-anchor="end" font-size="9" fill="#94A3B8">XVIIe–XVIIIe s.</text>
 </g>
-<g><title>Vosges (88) : Antoine Perrin, François Médard Lamard, Jean Baptiste Perrin, Marie Émée, Thérèse Noussot, Anne Cordier</title>
+<g><title>Allier (03) : Étienne Chamoux, Jean Chamoux, Jean Simonin, Françoise Chamoux, Gilberte Nevers, Jean Chamoux, Jean Simonin</title>
 <rect x="718" y="392" width="374" height="49" rx="8" fill="#FFFFFF" stroke="#E2DBD0" stroke-width="1"/>
-<rect x="718" y="392" width="5" height="49" rx="2.5" fill="#7C3F62"/>
-<text x="733" y="411" font-size="12.5" font-weight="700" fill="#1A202C">Vosges (88)</text>
-<text x="1080" y="411" text-anchor="end" font-size="12" font-weight="700" fill="#7C3F62">6 anc.</text>
-<text x="733" y="426" font-size="10" fill="#5F6B7A">Regnévelle, Martinvelle</text>
-<text x="1080" y="435" text-anchor="end" font-size="9" fill="#94A3B8">XVIIIe–XIXe s.</text>
+<rect x="718" y="392" width="5" height="49" rx="2.5" fill="#B4652A"/>
+<text x="733" y="411" font-size="12.5" font-weight="700" fill="#1A202C">Allier (03)</text>
+<text x="1080" y="411" text-anchor="end" font-size="12" font-weight="700" fill="#B4652A">7 anc.</text>
+<text x="733" y="426" font-size="10" fill="#5F6B7A">Le Bouchaud, Avrilly</text>
+<text x="1080" y="435" text-anchor="end" font-size="9" fill="#94A3B8">XIXe s.</text>
 </g>
-<g><title>Allier (03) : Étienne Chamoux, Jean Chamoux, Jean Simonin</title>
+<g><title>Vosges (88) : Antoine Perrin, François Médard Lamard, Jean Baptiste Perrin, Marie Émée, Thérèse Noussot, Anne Cordier</title>
 <rect x="718" y="446" width="374" height="49" rx="8" fill="#FFFFFF" stroke="#E2DBD0" stroke-width="1"/>
-<rect x="718" y="446" width="5" height="49" rx="2.5" fill="#B4652A"/>
-<text x="733" y="465" font-size="12.5" font-weight="700" fill="#1A202C">Allier (03)</text>
-<text x="1080" y="465" text-anchor="end" font-size="12" font-weight="700" fill="#B4652A">3 anc.</text>
-<text x="733" y="480" font-size="10" fill="#5F6B7A">Le Bouchaud, Avrilly</text>
-<text x="1080" y="489" text-anchor="end" font-size="9" fill="#94A3B8">XIXe s.</text>
+<rect x="718" y="446" width="5" height="49" rx="2.5" fill="#7C3F62"/>
+<text x="733" y="465" font-size="12.5" font-weight="700" fill="#1A202C">Vosges (88)</text>
+<text x="1080" y="465" text-anchor="end" font-size="12" font-weight="700" fill="#7C3F62">6 anc.</text>
+<text x="733" y="480" font-size="10" fill="#5F6B7A">Regnévelle, Martinvelle</text>
+<text x="1080" y="489" text-anchor="end" font-size="9" fill="#94A3B8">XVIIIe–XIXe s.</text>
 </g>
 <g><title>Aube (10) : Nicolas Ternoire</title>
 <rect x="718" y="500" width="374" height="49" rx="8" fill="#FFFFFF" stroke="#E2DBD0" stroke-width="1"/>
