@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Chronique familiale — Chamoux, Vautrot &amp; Perrin</title>
+<style>
+:root{
+  --bg:#FAF7F2; --paper:#FFFFFF; --ink:#1E293B; --muted:#57534E; --line:#E3DBCD;
+  --bordeaux:#7C2D36; --gold:#B08D57; --forest:#2F5D50; --slate:#1E3A5F;
+  --serif:Georgia,"Times New Roman",serif; --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:15.5px/1.62 var(--sans)}
+.topbar{
+  position:sticky;top:0;z-index:40;background:rgba(28,27,24,.95);backdrop-filter:blur(8px);
+  color:#F5F5F4;padding:10px 18px;display:flex;flex-wrap:wrap;align-items:center;gap:8px;border-bottom:1px solid rgba(255,255,255,.12);
+}
+.topbar .brand{font-family:var(--serif);font-size:15.5px;color:#F6EFE2;margin-right:auto}
+.topbar a{color:#F5F5F4;text-decoration:none;border:1px solid rgba(255,255,255,.22);padding:4px 11px;border-radius:7px;font-size:12.5px;background:rgba(255,255,255,.08)}
+.topbar a:hover{background:rgba(255,255,255,.2)}
+.topbar a.hl{background:var(--gold);border-color:var(--gold);color:#1C1917;font-weight:700}
+.wrap{max-width:960px;margin:28px auto 72px;padding:0 18px}
+article{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:38px 46px;box-shadow:0 8px 30px rgba(30,41,59,.06)}
+h1{font-family:var(--serif);font-size:32px;color:var(--slate);margin:0 0 12px;line-height:1.15}
+h2{font-family:var(--serif);font-size:23px;color:var(--bordeaux);margin:34px 0 12px;padding-bottom:6px;border-bottom:2px solid var(--line);scroll-margin-top:68px}
+h3{font-family:var(--serif);font-size:18px;color:var(--forest);margin:22px 0 8px}
+p{margin:0 0 12px}
+a{color:var(--slate);text-decoration:underline;text-underline-offset:2px}
+blockquote{margin:14px 0;padding:12px 16px;background:#FBF6EC;border-left:4px solid var(--gold);border-radius:0 10px 10px 0;color:#44403C;font-size:14.5px}
+hr{border:none;border-top:1px solid var(--line);margin:28px 0}
+ul{margin:8px 0 14px;padding-left:22px}
+li{margin-bottom:6px}
+ul.num-list{list-style:none;padding-left:0}
+ul.num-list li{background:#FAF7F2;border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin-bottom:10px}
+.num-badge{display:inline-flex;width:22px;height:22px;align-items:center;justify-content:center;border-radius:50%;background:var(--bordeaux);color:#fff;font-size:12px;font-weight:700;margin-right:6px}
+code{background:#F3EFE8;padding:1px 5px;border-radius:4px;font-size:13px;color:#334155}
+pre.diagram{background:#1E293B;color:#F8FAFC;border-radius:12px;padding:16px 18px;overflow-x:auto;font-size:12px;line-height:1.45;margin:14px 0}
+pre.diagram code{background:none;color:inherit;padding:0;font-size:12px}
+.tbl-wrap{overflow-x:auto;margin:14px 0 18px}
+table{width:100%;border-collapse:collapse;font-size:13.8px}
+th,td{border:1px solid var(--line);padding:8px 10px;text-align:left}
+th{background:#F3EFE8;color:var(--slate);font-weight:700}
+tr:nth-child(even) td{background:#FCFBF8}
+.map-fig{margin:14px 0;text-align:center}
+.map-fig img{width:100%;max-width:860px;height:auto;border-radius:12px;border:1px solid var(--line)}
+.map-fig figcaption{font-size:12px;color:var(--muted);margin-top:6px}
+.plain-ref{color:#334155;font-weight:500}
+.toc{background:#FAF7F2;border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:0 0 22px;display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13px}
+.toc strong{color:var(--slate)}
+.foot-note{margin-top:24px;text-align:center;font-size:12.5px;color:var(--muted)}
+@media (max-width:720px){article{padding:22px 18px} h1{font-size:25px} h2{font-size:20px}}
+@media print{.topbar{display:none} article{box-shadow:none;border:none;padding:0}}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <span class="brand">Nos Racines — Chronique Chamoux, Vautrot &amp; Perrin</span>
+  <a href="index.html">← Accueil</a>
+  <a href="presentation.html">Livret (14 diapos)</a>
+  <a href="carte.html">Carte de France</a>
+  <a href="arbre.html">Arbre interactif</a>
+  <a class="hl" href="#5-comprendre-les-implexes-branche-vautrot--foyer-de-buncey">Implexes</a>
+</header>
+<main class="wrap">
+  <article>
+    <nav class="toc">
+      <strong>Sommaire :</strong>
+      <a href="#carte-de-france-des-provenances-des-aïeux">Carte de France</a>
+      <a href="#1-médailles-bravoure--faits-militaires">Militaires &amp; portraits</a>
+      <a href="#2-proximité-avec-la-maison-du-roi-la-noblesse--les-châteaux">Maison du Roi &amp; châteaux</a>
+      <a href="#3-notables-gens-de-loi-chirurgiens--métiers-remarquables">Notables &amp; métiers</a>
+      <a href="#4-bizarreries-drames--anecdotes-de-famille">Anecdotes</a>
+      <a href="#5-comprendre-les-implexes-branche-vautrot--foyer-de-buncey">Implexes (Buncey)</a>
+    </nav>
+    <h1 id="chronique-familiale-branche-maternelle">Chronique familiale — Branche maternelle</h1>
+<blockquote><strong>Navigation rapide</strong> : <a href="arbre.html">Voir l’arbre interactif complet</a> · <a href="carte.html">Carte interactive (survol des aïeux)</a> · <a href="presentation.html">Présentation familiale (livret HTML)</a></blockquote>
+<p><em>Synthèse sourcée des faits marquants, distinctions, notables, proximités nobles ou royales et bizarreries familiales prouvés sur la lignée <strong>Chamoux, Vautrot &amp; Perrin</strong> (<code>353</code> ancêtres décédés depuis <strong>Eugène Chamoux × Denise Vautrot</strong>, <code>12</code> générations d’ascendance — <strong><code>22</code> ancêtres uniques en G13</strong> dont <code>15</code> prouvés, <code>2</code> à confirmer et <code>5</code> hypothèses ; <code>26</code> en comptant les <code>4</code> implexes G12/G13 — jusqu&#x27;à <strong><code>George Pelin</code>, v. <code>1611–1675</code></strong>, règne de Louis XIII). Tous les éléments ci-dessous sont prouvés par acte original lu directement, sauf mention contraire.</em></p>
+<blockquote><strong>Point de situation au 29 décembre 2026</strong> : <strong><code>366</code> personnes</strong> (<code>358</code> ascendants directs) · <strong><code>13</code> générations</strong> (<code>22</code> ancêtres uniques en G13, <code>26</code> avec implexes) · <strong><code>21</code> inhumations dans l&#x27;église</strong> · <strong><code>3</code> nœuds d&#x27;implexes prouvés à Buncey</strong> (<strong><code>12</code> ancêtres partagés</strong> — voir <a href="#5-comprendre-les-implexes-branche-vautrot--foyer-de-buncey">section 5 dédiée</a>) · <strong><code>3</code> portraits physiques militaires</strong> · <strong><code>2</code> lignées notariales</strong> à Cussy-les-Forges. <em>(Nouveaux <code>AD 52 V9</code> &amp; <code>AD 50 V2</code> : <strong><code>Jean Thibaut</code></strong>, <code>21e</code> inhumation dans l&#x27;église le <code>12/01/1677</code> + fille posthume <code>Anne</code>, <strong><code>Léonarde Cornetet</code></strong> nonagénaire <code>~90 ans</code>, <strong><code>Nesme Aubeloy</code></strong> vérifiée <code>prouve</code>, et percée normande <strong><code>+4</code> G12 à Beauchamps</strong> : <code>Gilles Auvray × Oline Lucas</code>, <code>Thomas Bidel × Margueritte Corbin</code> !)</em></blockquote>
+<hr>
+<h2 id="carte-de-france-des-provenances-des-aïeux">Carte de France des provenances des aïeux</h2>
+<p><figure class="map-fig"><img src="carte-france-aieux.svg" alt="Carte de France des provenances des aïeux — Branche Chamoux, Vautrot et Perrin" loading="lazy"><figcaption>Carte de France des provenances des aïeux — Branche Chamoux, Vautrot et Perrin</figcaption></figure></p>
+<ul>
+<li><strong><a href="carte.html">Ouvrir la carte interactive (passer la souris pour voir chaque aïeul) ↗</a></strong> · Voir la carte en plein écran (SVG)* — <strong>8 départements d&#x27;origine prouvés</strong> sur la branche maternelle (<strong>Chamoux, Vautrot &amp; Perrin</strong>, <code>350</code> ancêtres directs hors racine ; effectifs comptés d&#x27;après les actes <code>N / M / D</code> localisés) :</li>
+</ul>
+<div class="tbl-wrap"><table>
+<thead><tr><th>Département</th><th>Ancêtres localisés</th><th>Lignée(s)</th><th>Communes clés</th><th>Époque</th></tr></thead>
+<tbody>
+<tr><td><strong>Côte-d&#x27;Or (<code>21</code>)</strong></td><td><code>156</code></td><td>Chamoux · Vautrot · Perrin</td><td>Montbard, Châtillon-sur-Seine, Buncey, Époisses, Salives, Minot, Beneuvre</td><td>XVIIe–XXe s.</td></tr>
+<tr><td><strong>Yonne (<code>89</code>)</strong></td><td><code>35</code></td><td>Perrin</td><td>Cussy-les-Forges, Avallon, Bussières, Angely, Saint-Léger-Vauban</td><td>XVIIe–XIXe s.</td></tr>
+<tr><td><strong>Saône-et-Loire (<code>71</code>)</strong></td><td><code>18</code></td><td>Chamoux</td><td>Brandon, Verosvres, Vindecy, Ozolles, Meulin, Cluny, Dompierre-les-Ormes</td><td>XVIIIe–XXe s.</td></tr>
+<tr><td><strong>Haute-Marne (<code>52</code>)</strong></td><td><code>12</code></td><td>Vautrot</td><td>Chalancey, Musseau, Mouilleron</td><td>XVIIe–XVIIIe s.</td></tr>
+<tr><td><strong>Manche (<code>50</code>)</strong></td><td><code>8</code> <em>(+<code>4</code> G12 cités)</em></td><td>Vautrot (<code>Auvray / Vimond / Bidel</code>)</td><td>Beauchamps, Le Mesnil-Amand</td><td>XVIIe–XVIIIe s.</td></tr>
+<tr><td><strong>Vosges (<code>88</code>)</strong></td><td><code>6</code></td><td>Perrin (<code>Lamard / Noussot</code>)</td><td>Regnévelle, Martinvelle</td><td>XVIIIe–XIXe s.</td></tr>
+<tr><td><strong>Allier (<code>03</code>)</strong></td><td><code>3</code></td><td>Chamoux</td><td>Le Bouchaud, Avrilly</td><td>XIXe s.</td></tr>
+<tr><td><strong>Aube (<code>10</code>)</strong></td><td><code>1</code></td><td>Perrin (<code>Ternoire</code>)</td><td>Troyes</td><td>XIXe s.</td></tr>
+</tbody></table></div>
+<hr>
+<h2 id="1-médailles-bravoure-faits-militaires">1. Médailles, bravoure &amp; faits militaires</h2>
+<ul>
+<li><strong>Astère Vautrot (<code>1887–1925</code>) — Héros des premiers chars d&#x27;assaut de la Grande Guerre</strong> <em>(prouvé)</em>  </li>
+</ul>
+<p>Fiche : <span class="plain-ref">Astère Vautrot</span> · Actes : <span class="plain-ref">matricule R 2448</span>, <span class="plain-ref">décès 1925</span></p>
+<ul>
+<ul>
+<li>Classe 1907 (bureau de Dijon, matricule 484). D&#x27;abord au <strong>8e régiment de chasseurs</strong> (1908–1910), où il est blessé deux fois au genou droit (chute le 09/11/1909 et coup de pied de cheval le 02/02/1910).</li>
+<li>Rappelé le 2 août 1914 ; passe au <strong>81e régiment d&#x27;artillerie lourde</strong> (20/01/1917), puis au <strong>500e régiment d&#x27;artillerie / chars blindés</strong> (17/05/1918), unité pionnière de l&#x27;arme blindée française.</li>
+<li><strong>Croix de guerre avec étoile d&#x27;argent</strong>, cité à l&#x27;ordre des <strong>Chars Blindés n° 186 P</strong> :</li>
+</ul>
+</ul>
+<blockquote><em>« Mitrailleur qui a eu une très belle conduite au feu faisant preuve du plus grand sang-froid en retirant sa mitrailleuse de son char en feu. »</em></blockquote>
+<ul>
+<ul>
+<li><em>Note de recherche</em> : aucune <strong>Légion d&#x27;honneur</strong> directe (base Léonore) n&#x27;a été identifiée à ce stade sur les patronymes de la branche maternelle.</li>
+</ul>
+<li>*<em>Nicolas Lapalu (<code>1786–&lt; 1847</code>) — </em>« Militaire Retiré avec pension »<em> puis garde champêtre !</em><em> </em>(prouvé)*  </li>
+</ul>
+<p>Fiche : <span class="plain-ref">Nicolas Lapalus</span> · Actes : <span class="plain-ref">mariage 1815</span>, <span class="plain-ref">naissance Dominique 1818</span></p>
+<p>Lors de son mariage le <strong><code>8 avril 1815</code></strong> à Verosvres (Saône-et-Loire) avec <strong><code>Antoinette Lapalu</code></strong> (<code>° 04/01/1790</code> à Suin), <strong>Nicolas Lapalu</strong> (<code>° 07/10/1786</code>, signe <code>Lapalu</code>) est qualifié à <code>28 ans</code> de <strong><code>« militaire Retiré avec pension »</code></strong> — probable ancien soldat de l&#x27;Empire ! Trois ans plus tard, à la naissance de son fils <strong><code>Dominique</code></strong> (<code>27 juin 1818</code>, <strong>Dompierre-les-Ormes</strong>), il exerce comme <strong><code>garde champêtre</code></strong> !</p>
+<h3 id="portraits-physiques-d-archives-signalements-militaires">Portraits physiques d&#x27;archives (signalements militaires)</h3>
+<ul>
+<li><strong>Astère Vautrot (<code>1887–1925</code>)</strong> — <em>Signalement à 20 ans (classe 1907, matricule n° 484)</em> <em>(prouvé)</em>  </li>
+</ul>
+<p>Acte : <span class="plain-ref">matricule R 2448 — cadre Signalement</span> · <span class="plain-ref">bas du cadre</span></p>
+<ul>
+<ul>
+<li><strong>Taille</strong> : <code>1 m 62</code> · <strong>Cheveux &amp; sourcils</strong> : châtains · <strong>Yeux</strong> : gris</li>
+<li><strong>Front</strong> : rond · <strong>Nez</strong> : moyen · <strong>Bouche</strong> : grande · <strong>Menton</strong> : rond · <strong>Visage</strong> : ovale</li>
+<li><strong>Marques particulières</strong> : néant (tiret) · <strong>Instruction</strong> : degré <code>3</code> (sait lire, écrire et compter)</li>
+</ul>
+<li><strong>Jules Honoré Perrin (<code>1864–&lt; 1920</code>)</strong> — <em>Signalement à 20 ans (classe 1884, matricule n° 1462)</em> <em>(prouvé)</em>  </li>
+</ul>
+<p>Actes : <span class="plain-ref">matricule R 2248 v479</span> · <span class="plain-ref">signalement</span> · <span class="plain-ref">services</span></p>
+<ul>
+<ul>
+<li><strong>Taille</strong> : <code>1 m 55</code> · <strong>Cheveux &amp; sourcils</strong> : noirs · <strong>Yeux</strong> : noirs</li>
+<li><strong>Front</strong> : ordinaire · <strong>Nez</strong> : moyen · <strong>Bouche</strong> : moyenne · <strong>Menton</strong> : rond · <strong>Visage</strong> : ovale</li>
+<li><strong>Marques particulières</strong> : néant · <strong>Instruction</strong> : degré <code>3</code></li>
+</ul>
+<li><strong>Jules Jean-Baptiste Alexandre Vautrot (<code>1851–&lt; 1920</code>)</strong> — <em>Signalement à 20 ans (classe 1871, Garde nationale mobile, n° 528)</em> <em>(prouvé)</em>  </li>
+</ul>
+<p>Actes : <span class="plain-ref">matricule R 2161 v63</span> · <span class="plain-ref">signalement</span> · <span class="plain-ref">taille</span></p>
+<ul>
+<ul>
+<li><strong>Taille</strong> : <code>1 m 58</code> · <strong>Sourcils</strong> : blonds <em>(cheveux : idem <code>[?]</code>)</em> · <strong>Yeux</strong> : <code>[illisible — bruns/roux ?]</code></li>
+<li><strong>Front</strong> : ordinaire · <strong>Nez</strong> : moyen · <strong>Bouche</strong> : petite · <strong>Menton</strong> : rond · <strong>Visage</strong> : ovale</li>
+<li><strong>Instruction</strong> : degré <code>1</code> (sait lire et écrire)</li>
+<li><em>Parcours</em> : domestique à Beneuvre en 1871, puis élection de domicile à Buncey ; exercices au <strong>27e de ligne</strong> (<code>1878</code>, <code>1880</code>), <strong>58e RI territorial</strong> (<code>1881</code>), libéré le <code>01/11/1897</code>.</li>
+</ul>
+<li><strong>Nicolas Vautrot (<code>1813–?</code>)</strong> — <em>Tirage au sort classe 1833 (Recey-sur-Ource, n° <code>52</code>)</em> <em>(prouvé)</em>  </li>
+</ul>
+<p>Actes : <span class="plain-ref">liste R 1621 v87</span> · <span class="plain-ref">détail motif</span></p>
+<ul>
+<ul>
+<li>Hors contingent (limite au n° 46), donc taille non mesurée ; motif inscrit : <strong>« Blessure à la jambe gauche. »</strong></li>
+<li>Journalier résidant à Beneuvre, inscrit comme fils de <strong>Marie Vautrot</strong> (sans nom de père).</li>
+</ul>
+<li><em>En cours / numérisées en ligne (AD 21, séries antérieures à 1867)</em> : listes de tirage au sort d’<strong>Antoine Perrin</strong> (<code>1845</code>, <code>R 1683</code>) et de <strong>Nicolas Ternoire</strong> (<code>1854</code>, <code>R 1745</code>).</li>
+</ul>
+<hr>
+<h2 id="2-proximité-avec-la-maison-du-roi-la-noblesse-les-châteaux">2. Proximité avec la Maison du Roi, la noblesse &amp; les châteaux</h2>
+<blockquote><strong>Mise au point rigoureuse</strong> : aucun <strong>lien de sang</strong> avec la royauté ni titre de noblesse direct n&#x27;est prouvé à ce jour dans la lignée maternelle. En revanche, plusieurs actes montrent des ancêtres <strong>gravitant directement autour de la Maison du Roi, de grands seigneurs bourguignons et de châteaux</strong>.</blockquote>
+<ul>
+<li>*<em>Me Pierre Angely, officier de la Maison du Roi (Louis XIV) — </em>Beau-frère<em> de notre maître chirurgien !</em><em> </em>(prouvé)*  </li>
+</ul>
+<p>Fiches : <span class="plain-ref">Edme Bert</span>, <span class="plain-ref">Claude Basquier</span> · Actes : <span class="plain-ref">sépulture 1684</span>, <span class="plain-ref">mariage 1699 v36</span>, <span class="plain-ref">v37</span></p>
+<p>À la sépulture de <strong>Me Claude Bacquier</strong> le <code>02/08/1684</code> à Époisses assiste <strong>Me Pierre Angely, lieutenant audit Époisses, qualifié explicitement de « son beau-frère »</strong> (aux côtés de <strong>Me François Resmond</strong>, <em>« aussi beau-frère »</em>) — le même cercle familial que le <strong>Me Pierre Angely, officier de la Maison du Roi</strong>, témoin et signataire au mariage d&#x27;<strong>Edme Bert</strong> et <strong>Jeanne Tollard</strong> le <code>02/03/1699</code> à Époisses (avec Me Jean Gueneau, notaire royal à Toutry) ! Et au baptême de <strong>Jeanne Tollard</strong> (<code>27/04/1681</code>, <span class="plain-ref">acte</span>), le parrain est <strong>M. Jean Angely</strong> (praticien) et la marraine <strong>Dlle Jeanne Séguier</strong>, fille de <strong>M. Claude Séguier</strong> (<em>avocat à Avallon</em>).</p>
+<ul>
+<li><strong>Château d&#x27;Époisses — Me Claude Cullot (<code>1663</code>) &amp; Claude de Saulx, marquise d’Époisses (<code>1625</code>)</strong> <em>(prouvé)</em>  </li>
+</ul>
+<p>Fiche : <span class="plain-ref">Edmée Basquier</span> · Actes : <span class="plain-ref">baptême 1663</span>, <span class="plain-ref">baptême 1625</span></p>
+<p>Le 15 mai 1663 à Époisses, <strong>Edmée Bacquier</strong> (fille du chirurgien Me Claude Basquier) a pour parrain <strong>Me Claude Cullot, intendant de Madame la Marquise</strong> — à l&#x27;époque exacte de l&#x27;installation des <strong>comtes de Guitaut</strong> au château d&#x27;Époisses (familiers du Grand Condé et hôtes réguliers de la marquise de Sévigné). Et dès le <strong>20 juillet 1625</strong>, un <strong>Claude Bacquier</strong> lettré (possible père ou oncle du chirurgien) signe à Époisses juste sous <strong>haute et puissante dame Claude de Saulx, marquise d’Époisses</strong> !</p>
+<ul>
+<li><strong>Dame Barbe Guetard (<code>† 1754</code>) — Fermière de la Comtesse de Guitaut &amp; maîtresse de poste</strong> <em>(prouvé)</em>  </li>
+</ul>
+<p>Fiche : <span class="plain-ref">Barbe Guetard</span> · Acte : <span class="plain-ref">sépulture 1754</span></p>
+<p>Veuve de Me Louis Sageat, elle est qualifiée à son décès (10 avril 1754) de <strong>maîtresse de poste à Cussy-les-Forges</strong> et <strong>fermière de Madame la Comtesse de Guiteaux [Guitaut], dame de Cussy</strong>. <em>(Le relais de poste royal était un poste de confiance stratégique sur la route reliant Avallon à Époisses/Dijon.)</em></p>
+<ul>
+<li><strong>Me Jean Pelin, notaire royal (<code>v. 1639–1699</code>) &amp; le valet de chambre de Monseigneur le Prince (<code>1675</code>)</strong> <em>(prouvé)</em>  </li>
+</ul>
+<p>Actes : <span class="plain-ref">baptême Pierrette 1675 &amp; sépulture George Pelin</span> · <span class="plain-ref">sépulture Jean Pelin 1699</span></p>
+<p>À son baptême le <code>19 mai 1675</code> à Cussy-les-Forges, <strong>Pierrette Marie Pelin</strong> (fille du notaire royal <strong>Me Jean Pelin</strong> — prénom rectifié après relecture de 3 actes originaux !) a pour parrain <strong>Mre Pierre Brosset, valet de chambre de Monseigneur le Prince et capitaine du château de Poisieux</strong> (paroisse de Cussy) !</p>
+<ul>
+<li><strong>Me Charles François Bourdet &amp; le Marquis du Fresne (<code>1702–1703</code>, Paris &amp; Cussy-les-Forges)</strong> <em>(prouvé)</em>  </li>
+</ul>
+<p>Fiches : <span class="plain-ref">Charles François Bourdet</span>, <span class="plain-ref">Pierre Bourdet</span> · Actes : <span class="plain-ref">mariage 1702</span>, <span class="plain-ref">baptême Pierre 1703</span></p>
+<p>À son mariage le <code>14/02/1702</code> à Cussy-les-Forges avec <strong>Dlle Pierrette Pelin</strong> (fille du notaire royal <strong>Me Jean Pelin</strong>), <strong>Me Charles François Bourdet</strong> est dit <em>« demeurant à Paris au service de Mr le Marquis du Fresne »</em> (dispense de trois bans légalisée à Paris Saint-Paul et par Mgr Gabriel, évêque d’Autun). L’année suivante, son fils <strong>Pierre Bourdet</strong> (<code>27/07/1703</code>) a pour parrain <strong>Me Pierre Bidault</strong> (<em>maître particulier des Eaux et Forêts aux bailliages d’Auxois et d’Avallon</em>) <strong>au nom de Messire Richard Hennequin, chevalier, seigneur et marquis du Fresne</strong>, et pour marraine <em>Dlle Marie Houdaille</em> (<em>sa cousine</em>) <strong>au nom de Dame Élisabeth Catherine Le Breton, veuve de Messire Philippe d’Augy, chevalier, seigneur de Saint-Paul</strong>.</p>
+<ul>
+<li><strong>Jacques Ganzebault de Darbois, écuyer, seigneur de Buncey et Darbois (<code>1702</code>)</strong> <em>(prouvé)</em>  </li>
+</ul>
+<p>Fiche : <span class="plain-ref">Jean Durand</span> · Acte : <span class="plain-ref">mariage 1702</span></p>
+<p>Le seigneur local assiste et signe en personne (<code>ganzebault DeDarbois</code>) au mariage de <strong>Jean Durand</strong> et <strong>Jeanne Larré</strong> le 7 février 1702 à Buncey.</p>
+<ul>
+<li><strong>Mr le Marquis de Thiange (<code>3 mai 1673</code>, Chalancey, Haute-Marne)</strong> <em>(prouvé)</em>  </li>
+</ul>
+<p>Fiche : <span class="plain-ref">Magdelaine Thibault</span> · Acte : <span class="plain-ref">baptême 1673</span></p>
+<p>Au baptême de <strong>Magdelaine Thibault</strong> (née la veille, <code>2 mai 1673</code>, fille de <code>Jean Thibault × Jeanne Coyturet</code>), le parrain est <strong><code>Claude Regnie [Regnier], cuisinier de Mr le Marquis de Thiange</code></strong> (signe <code>Claud Regnie</code>).</p>
+<hr>
+<h2 id="3-notables-gens-de-loi-chirurgiens-métiers-remarquables">3. Notables, gens de loi, chirurgiens &amp; métiers remarquables</h2>
+<ul>
+<li><strong>Une dynastie de notaires et de maires à Cussy-les-Forges (89)</strong> <em>(prouvé)</em></li>
+<ul>
+<li><span class="plain-ref">Me Claude Leclerc (<code>1718–1768</code>)</span> : <strong>notaire royal</strong> à Cussy-les-Forges (1753–1768), fils d&#x27;un couvreur en tuiles d&#x27;Avallon (<strong><code>Claude Leclerc</code>, v. <code>1689–24/05/1749</code></strong>, inhumé dans l&#x27;église <strong>Saint-Pierre d&#x27;Avallon</strong> — <strong><code>19e</code> sépulture d&#x27;église !</strong>, <span class="plain-ref">acte 1749</span> — ascension sociale nette en une génération !). Son mariage le <strong><code>10 décembre 1753</code></strong> à Cussy-les-Forges avec <strong>Dlle Barbe Louise Bourdet</strong> (dispense de 2 bans et d&#x27;Avent par l&#x27;évêque d&#x27;Autun, <span class="plain-ref">acte 1753</span>) réunit <strong><code>Messire Joseph André de Bretagne</code></strong>, <em>chevalier seigneur de Ruère</em>, <strong><code>Me Pierre Monfoy</code></strong> (<em>avocat</em>), <strong><code>Me Nicolas Pelin</code></strong>, <strong><code>Me Edme Bonnet</code></strong> et <strong><code>Me Jean Lardery</code></strong> (<em>chirurgiens</em>).</li>
+<li><span class="plain-ref">Pierre Claude Leclerc (<code>1754–1808</code>)</span> : <strong>notaire impérial et maire de Cussy-les-Forges</strong> (1806–1808).</li>
+</ul>
+<li><strong>Une deuxième lignée notariale à Cussy-les-Forges — Me Jean Pelin (<code>v. 1639–1699</code>)</strong> <em>(prouvé)</em>  </li>
+</ul>
+<p>Un demi-siècle avant les Leclerc, <strong>Me Jean Pelin</strong> (fils de <strong>George Pelin</strong>, maréchal, <strong>v. <code>1611–1675</code>, nouvel ancêtre le plus ancien de l’arbre !</strong> — <em>piste d’épouse repérée à Trévilly le <code>22/12/1668</code> : <strong><code>Jeanne Couleran [Bouleran ?]</code></strong>, <span class="plain-ref">acte 1668</span>, retenue en <code>hypothese</code> pour <code>Me Jean Pelin</code></em>) exerçait déjà comme <strong>notaire royal à Cussy-les-Forges</strong> (<span class="plain-ref">baptême 1675 &amp; sépulture George</span> · <span class="plain-ref">sépulture 1699</span>). Sa veuve <strong>Dame Jeanne Boullinat</strong> (<code>v. 1631–1701</code>) est accompagnée à sa sépulture par son fils <em>Me Pelin, docteur en médecine</em>, et son gendre <em>Me François Houdaille, marchand</em> (<span class="plain-ref">sépulture 1701</span>).</p>
+<ul>
+<li><strong>Me François Rémond (<code>† &lt; nov. 1742</code>)</strong> — Bourgeois à Époisses (1699), marchand à Changy (1702), puis <strong>greffier en chef de la baronnie de Forléans</strong> (1734). Son mariage le <code>16 mai 1702</code> à Époisses avec <strong>Dlle Edmée Bacquier</strong> réunit un <strong>écuyer</strong> (<em>Jean de Laveau, sieur de Marey</em>), <strong>deux notaires royaux</strong> (<em>Me Jean Gueneau</em> à Toutry &amp; <em>Me Jacques de La Massoy [?]</em> à Semur) et <strong>trois chirurgiens Bacquier</strong> (<span class="plain-ref">mariage 1702</span> · <span class="plain-ref">baptême Jaques 1705</span>).  </li>
+</ul>
+<p>Fiche : <span class="plain-ref">François Rémond</span></p>
+<ul>
+<li><strong>Me Claude Basquier (<code>v. 1631–1684</code>)</strong> — <strong>Maître chirurgien</strong> à Époisses, inhumé le <code>02/08/1684</code> à environ 53 ans (<strong>parmi les plus anciens ancêtres datés de l&#x27;arbre — début du règne de Louis XIII, juste après <code>George Pelin</code>, v. <code>1611–1675</code></strong> — devant son épouse <span class="plain-ref">Dame Brigide Monnard</span>, née vers <code>1635</code>, et leurs beaux-frères Me Pierre Angely et Me François Resmond).  </li>
+</ul>
+<p>Fiche : <span class="plain-ref">Claude Basquier</span> · Acte : <span class="plain-ref">sépulture 1684</span></p>
+<ul>
+<li><strong>Ancêtres inhumés dans l&#x27;église (<code>20</code> !)</strong> <em>(marque de notabilité locale)</em> : *<em><code>Maistre Estienne Vaulthereau</code> (<code>30 mars 1658</code>, église Saint-Germain de Grancey-le-Château — avec fondation d&#x27;un </em>Libera<em> tous les dimanches de l&#x27;année devant le grand Crucifix ! <span class="plain-ref">sépulture 1658</span>)<strong>, </strong>George Pelin<strong> (<code>v. 1611–1675</code>), </strong>Pierre de Sailly<strong> (<code>1696</code>, Beauvilliers), </strong>Me Jean Pelin<strong> (<code>1699</code>), </strong>Dame Jeanne Boullinat<strong> (<code>1701</code>), </strong>Jeanne Requichot<strong> (<code>1707</code>), </strong>Jacques Oudaille<strong> (<code>1717</code>, Beauvilliers), </strong>Jeanne Le Clerc<strong>, </strong>Catherine Baillot<strong> &amp; </strong>François Guettard<strong> (<code>1718</code>), </strong>César Mathieu<strong> (<code>1731</code>), </strong>Claude Robert<strong> (<code>1732</code>, Villarnoux — à la tête d&#x27;une </strong>dynastie de <code>4</code> meuniers<strong> : lui-même au moulin de Villarnoux, ses <code>3</code> fils </strong>Andéol<strong> au moulin de Bussières, </strong>Pierre<strong> au moulin de Saint-Andeux et </strong>Jean<strong> au Moulin Rouge, plus son gendre </strong>Jean Colas<strong> garde des bois ! <span class="plain-ref">sépulture 1732</span>), </strong>Me Louis Sageat<strong> (<code>1735</code>), </strong>Me Pierre Bourdet<strong> (<code>1742</code>), </strong>Jeanne Byery<strong> (<code>1747</code>, Villarnoux, <span class="plain-ref">sépulture 1747</span>), </strong>Claude Leclerc<strong> (<code>25/05/1749</code>, </strong>St-Pierre d&#x27;Avallon<strong> — couvreur en tuiles !), </strong>François Lagneau<strong> (<code>1750</code>), </strong>Dame Barbe Guetard<strong> (<code>1754</code>), </strong>Jaques Rémond<strong> (<code>1757</code>) et </strong>Marie Baudouin</em>* (<code>1766</code>, Villarnoux).</li>
+<li><strong>Autres gens de loi, d&#x27;école &amp; administrateurs liés</strong> :</li>
+<ul>
+<li><strong>Claude Durand (<code>1782</code>)</strong> : <strong>recteur d&#x27;école</strong> à Buncey (<span class="plain-ref">fiche</span>).</li>
+<li><strong>Claude Micard (<code>1707</code>)</strong> : <strong>admodiateur</strong> (fermier seigneurial) à Busserotte, oncle de <span class="plain-ref">Nicolas Penotet</span>.</li>
+<li><strong>Me J. Mallot</strong> (avocat à la cour) et <strong>Claude Dargilly</strong> (procureur d&#x27;office) : témoins au mariage d&#x27;<span class="plain-ref">Andéol Lagneau</span> à Sincey-lès-Rouvray (<code>23/11/1728</code>, <span class="plain-ref">acte</span>).</li>
+<li><strong>Me Charles Bureau, notaire royal</strong> &amp; <strong>Me Hugues Bureau</strong>, marchand à La Roche (<code>03/07/1694</code>) : témoins au mariage de <strong>Michel Arbillot × Anthoinette Bureau</strong> (<span class="plain-ref">acte</span>).</li>
+<li><strong>Mr Nicolas Monjarde, juge de la Justice de Musseau</strong>, et <strong>Me Denys Viard, greffier</strong> (fils de feu <strong><code>Me Anthoine Viard</code></strong>) (<code>7 juin 1661</code>, Musseau) : témoins au mariage <strong><code>Jean Parmain × Margueritte Viard</code></strong> (<span class="plain-ref">mariage 1661</span> — <strong>2e plus ancien acte de mariage lu dans tout l&#x27;arbre</strong> après <code>1649</code> !).</li>
+<li><strong>Jean-Baptiste Hubert Simonnot, huissier royal à Châtillon-sur-Seine</strong> (<code>26/01/1784</code>) : témoin au remariage de <strong>Philippe Dumont × Françoise Vachez</strong> à Saint-Vorles (<span class="plain-ref">acte 1784</span>).</li>
+<li><strong>Me Michel Lassevet [?], greffier de la Maréchaussée d&#x27;Avallon</strong> (<code>12/10/1666</code>) : parrain au baptême de <strong>Michel Arbillot</strong> à La Roche-en-Brenil (mention marginale confirmant son mariage du <code>03/07/1694</code>, <span class="plain-ref">acte 1666</span>).</li>
+<li><strong>Me Hugue Loriot, fils de feu Me Hugue Loriot, châtelain de Saint-Léger-Fourcheret et Vieux-Château</strong> (<code>23/02/1700</code>) : parrain au baptême de <strong>Hugue Lagneau</strong>, fils de <code>François Lagneau × Jeanne Requichot</code> à Saint-Andeux (<span class="plain-ref">acte 1700</span>).</li>
+<li><strong>Claude Baudouin, « étudiant à Dijon »</strong> (<code>21/11/1693</code>, Noidan <code>456/002</code> v164, <span class="plain-ref">acte 1693</span>) : parrain du fils de <strong>Claude Baudouin dit Thibault</strong> et <strong>Claudine Baudouin dite Boule</strong> (baptême célébré par le prieur religieux de <strong>l&#x27;Ordre de Saint-Jean-de-Jérusalem / Malte</strong> !).</li>
+<li><strong>Baptême de Me Pierre Bourdet (<code>27/07/1703</code>, Cussy-les-Forges)</strong> <em>(prouvé)</em> : <em>Fait curieux sur la page de droite du même folio (août 1703) : la fille de <strong>Me Nicolas Pelin, docteur en médecine à Cussy</strong> (parenté à explorer avec Pierrette Pelin !), a pour parrain un nommé <strong>Me François Chamoux, chirurgien à Savigny</strong> !</em></li>
+</ul>
+<li><strong>Métiers anciens pittoresques</strong> : <strong>marchand de fer itinérant des Vosges</strong> (<span class="plain-ref">François Médard Lamard</span>, Martinvelle 1825), <strong>laboureur et minerois</strong> (mineur de fer, <span class="plain-ref">Pierre Dumon</span>, † 1777), <strong>maître charron</strong> (<span class="plain-ref">Pierre Voulmier</span>, † 1721), <strong>hostelier et laboureur</strong> (<span class="plain-ref">Jean Nauldet</span>, Minot 1685), <strong>menuisier</strong> (<span class="plain-ref">Barthélemy Couturier</span>, Minot 1721), <strong>dégraisseur d&#x27;habits</strong> (<span class="plain-ref">Antoine Perrin</span>, 1864), <strong>tamisier</strong> (<span class="plain-ref">Gabriel Vimond</span>, 1806), <strong>drapier</strong> (<span class="plain-ref">Nicolas Penotet</span>, 1710), <strong>sabotiers</strong> (<span class="plain-ref">Nicolas Ternoire</span>, 1864), <strong>maître tissier de toile</strong>, <strong>meunier</strong>, <strong>charcutier-revendeur</strong>, <strong>employé au PLM / retraité SNCF</strong> (<span class="plain-ref">François Chamoux</span>, 1913–1968).</li>
+</ul>
+<hr>
+<h2 id="4-bizarreries-drames-anecdotes-de-famille">4. Bizarreries, drames &amp; anecdotes de famille</h2>
+<ul>
+<li><strong>Le quadruple mariage <code>Monin × Bert</code> (<code>31 août 1734</code>, Époisses)</strong> — Le même jour, <strong>quatre frères et sœurs Monin épousent quatre frères et sœurs Bert</strong> d&#x27;une même maison, avec une dispense de consanguinité du 3e au 4e degré délivrée par l&#x27;évêché de Langres (<em>siège vacant</em>) ! <em>(Et à <strong>Nod-sur-Seine</strong>, <strong>DEUX triples mariages</strong> chez les <code>Francolin</code> : <strong><code>10 novembre 1669</code></strong>, <span class="plain-ref">acte 1669</span>, <code>Toussaint Francolin × Martine Leautey</code> avec <code>Nicolas Fourée × Jeanne Francolin</code> et <code>David Francolin × Julienne Leautey</code>, puis <strong><code>5 février 1703</code></strong>, <span class="plain-ref">acte 1703</span>, <code>Pierre Francolin × Anne Lassus</code>, <strong><code>George Lassus × Anne Francolin</code></strong>, et <code>Humbert Leoté × Françoise Francolin</code> !)</em>  </li>
+</ul>
+<p>Fiche : <span class="plain-ref">Pierre Monin</span> · Actes : <span class="plain-ref">1734 v218 bd</span>, <span class="plain-ref">v218 hd</span></p>
+<ul>
+<li><strong>Le double mariage croisé <code>Monnyot × Joliet</code> (<code>14 avril 1711</code>, Fraignot)</strong> — Claude Monnyot épouse Louise Joliet le même jour que sa sœur Madeleine Monniot épouse François Joliet. <em>(Un second double mariage croisé frère/sœur — <strong><code>Jean Baudouin × Marie Morisot</code></strong> et <strong><code>Antoine Morisot × Anne Baudouin</code></strong>, le <code>13 février 1787</code> à Fraignot — est confirmé sur les vues 70–71 ; le mariage vue 71, <span class="plain-ref">acte 1787</span>, comporte aussi une lettre de recedo signée par <strong>Mr Morisot, curé de Prothoy</strong> !)</em>  </li>
+</ul>
+<p>Fiche : <span class="plain-ref">Claude Monnyot</span> · Acte : <span class="plain-ref">1711 v46</span></p>
+<ul>
+<li><strong>Un implexe avéré à Buncey (3 dispenses de Langres)</strong> — <span class="plain-ref">Nicolas Vaché</span> et Philippe Vaché sont frères (tous deux fils d&#x27;Edme Vaché × Reine Jouvenot) <strong>et tous deux tes ancêtres directs</strong> ! Leurs descendants se sont remariés entre cousins, générant trois dispenses de consanguinité de l&#x27;évêque de Langres (<code>1733</code>, <code>1752</code>, <code>1764</code>).</li>
+<li><strong>Un DEUXIÈME implexe avéré à Buncey (<code>février 1702</code>)</strong> — <strong>Jean Durand</strong> (<code>m. 7 fév. 1702</code> à Jeanne Larré) et <strong>Nicolle Durand</strong> (<code>m. 26 fév. 1702</code> à <strong>Edme Treuffet</strong>, fils de <strong>Joseph Treuffet l’aîné</strong> et <strong>Marguerite de Larré</strong>) sont <strong>frère et sœur</strong>, mariés à <strong>19 jours d’intervalle sur la même double page</strong> — <strong>et tous deux tes ancêtres directs</strong> ! (<span class="plain-ref">v50 droite</span> · <span class="plain-ref">v50 gauche</span>)</li>
+<li><strong>Mariée à 14 ans et 11 mois — et rajeunie de 10 ans par un lapsus !</strong> — Le 21 février 1713 à Buncey, le copiste écrit que <span class="plain-ref">Jeanne Bornot</span> est âgée de <em>« quatre ans »</em>. Son baptême du <strong>27 mars 1698</strong> prouve qu&#x27;il a simplement élidé <strong>« quatorze ans »</strong> : elle avait 14 ans et 11 mois !  </li>
+</ul>
+<p>Actes : <span class="plain-ref">baptême 1698</span>, <span class="plain-ref">mariage 1713</span></p>
+<ul>
+<li>*<em>Une opposition au mariage jugée </em>« inutilement et mal à propos »*** — Le 25 octobre 1734 à Époisses, le mariage de <span class="plain-ref">Jaques Rémond</span> avec Jeanne Guillemot n&#x27;a lieu qu&#x27;après levée d&#x27;une opposition formée par un nommé Viennot, qualifiée sans ménagement par le curé d&#x27;« inutilement et mal à propos ».  </li>
+</ul>
+<p>Acte : <span class="plain-ref">mariage 1734 v221</span></p>
+<ul>
+<li><strong>Le patronyme <code>Vautrot</code> transmis par la mère (<code>1813</code>)</strong> — <span class="plain-ref">Nicolas Vautrot</span> naît <em>de père inconnu</em> le 19 septembre 1813 à Châtellenot (Terrefondrée), fils naturel de Marie Vautrot, domestique.  </li>
+</ul>
+<p>Actes : <span class="plain-ref">naissance 1813 p1</span>, <span class="plain-ref">p2</span></p>
+<ul>
+<li><strong>Trois enfants légitimés par le maire-notaire (<code>1806</code>)</strong> — Lorsqu&#x27;il épouse <span class="plain-ref">Christine Houdaille</span> le 5 février 1806, le notaire impérial et maire de Cussy-les-Forges <span class="plain-ref">Pierre Claude Leclerc</span> légitime <strong>trois enfants naturels</strong> déjà nés du couple (Magdelaine, Pierre Claude et Lazarette).  </li>
+</ul>
+<p>Actes : <span class="plain-ref">mariage 1806 v38</span>, <span class="plain-ref">v39</span></p>
+<ul>
+<li><strong>Un enfant né deux mois avant le mariage (<code>1702</code>)</strong> — En juin 1702 à Buncey, Catherine Le Bœuf donne naissance à un garçon nommé Georges, déclaré issu de <span class="plain-ref">Nicolas Vaché</span> auprès de la sage-femme ; le couple se marie deux mois plus tard le 17 août 1702.  </li>
+</ul>
+<p>Actes : <span class="plain-ref">1702 v51</span>, <span class="plain-ref">v52</span></p>
+<ul>
+<li><strong>Naissances posthume &amp; décès tragiquement proches</strong> :</li>
+<ul>
+<li><span class="plain-ref">Christine Houdaille</span> naît <strong>posthume</strong> le 25 janvier 1772, six semaines après la mort de son père Jean Oudaille (~25 ans) (<span class="plain-ref">baptême 1772</span>).</li>
+<li><strong>Jeanne Requichot</strong> décède le 14 octobre 1707 à Saint-Andeux, <strong>sept mois</strong> seulement après la naissance de son fils <span class="plain-ref">Andéol Lagneau</span> (<code>06/03/1707</code>, <span class="plain-ref">baptême</span>, <span class="plain-ref">sépulture</span>).</li>
+<li><span class="plain-ref">Toussaint Larré</span> décède le 9 juin 1702 (~50 ans), <strong>quatre mois</strong> après le mariage de sa fille Jeanne.</li>
+<li><span class="plain-ref">Astère Vautrot</span> décède le 28 mai 1925, <strong>neuf jours</strong> seulement après la naissance de sa fille Denise.</li>
+</ul>
+<li><strong>L&#x27;énigme « Tripier dite Cadette » résolue</strong> — L&#x27;acte de décès de 1864 attribuait ce surnom à la mère de Jean-Baptiste Lagneau : il s&#x27;agit de <span class="plain-ref">Françoise Brizard</span>, veuve en premières noces de Pierre Tripier, et confondue en 1799 par le greffier de Rouvray avec une homonyme née en 1756 d&#x27;une certaine Reine Thibault.</li>
+<li><strong>Un nom caché sous un timbre fiscal royal (<code>1688</code>)</strong> — Le patronyme de <span class="plain-ref">Jeanne Gomard</span> était masqué par un timbre royal (<code>V.N. / 1 SOL</code>) sur le mariage de 1688 ; il a été débloqué grâce au baptême d&#x27;Anne (1667) et au mariage du <strong>22 janvier 1658</strong> à Salives (<span class="plain-ref">acte 1658</span>). <em>(Et notre <strong>plus vieil acte de mariage lu dans tout l&#x27;arbre</strong> est désormais <strong><code>Simon Oudaille × Edmée Cartier</code>, le <code>4 octobre 1649</code></strong> à Saint-Léger-Vauban, <span class="plain-ref">acte 1649</span> — 9 ans plus tôt !)</em></li>
+<li><strong>Née chez un cabaretier en route depuis les Vosges (<code>17 juin 1825</code>, Senailly) &amp; percée AD 88 (<code>+6</code> ancêtres vosgiens !)</strong> <em>(prouvé ! — <strong><code>313</code> personnes</strong>)</em> — <strong>Jeanne Lamard</strong> naît <em>chez Edme Hurtefeu, cabaretier à Senailly (21)</em>, parce que son père <strong>François Médard Lamard</strong>, <em>marchand de fer</em> (et déjà <strong>veuf de <code>Françoise Feriot</code></strong>, décédée à <strong>Vaise [Rhône]</strong> le <code>11 novembre 1810</code> — remarquable mobilité entre Vosges, région lyonnaise et Bourgogne !), était domicilié à <strong>Martinvelle (Vosges, 88)</strong> où il avait épousé <strong>Marie Aimé [Émée]</strong> le <strong><code>17 août 1811</code></strong> <em>(date corrigée par l&#x27;acte original — et non <code>16 septembre 1812</code> !)</em> (<span class="plain-ref">mariage 1811</span>) : fils de <strong><code>François Lamard</code></strong> (<em>cultivateur</em>) <strong><code>× Anne Vincent</code></strong> et de <strong><code>Jean Aimé dit Ogier</code></strong> (<em>manouvrier</em>) <strong><code>× Anne Cordier</code></strong> (<code>† 29/05/1809</code>) ! C’est dans le même canton de Monthureux-sur-Saône, au village voisin de <strong>Regnévelle (88)</strong>, qu’est né trois mois plus tôt son futur mari <strong>Antoine Perrin</strong> (<strong><code>11 mars 1825</code></strong> à 22h, déclaré le <code>12</code>, <span class="plain-ref">acte 1825</span> — <em>7 jours d&#x27;écart avec son acte de décès de 1895 qui disait le 18 mars</em>), fils de <strong><code>Jean Baptiste Perrin</code></strong> (<em>maçon</em>, v. <code>1781–1782</code>) <strong><code>× Thérèse Noussot [Noullot]</code></strong> (mariés le <code>26/12/1819</code> en <span class="plain-ref">TD</span>) ! (<span class="plain-ref">naissance Jeanne 1825</span> · <span class="plain-ref">décès Antoine 1895</span>)</li>
+<li><strong>Un accident tragique en forêt (<code>9 juin 1783</code>, Buncey / Chamesson)</strong> — <strong>Elizabeth Laloue</strong> (31 ans), première épouse de <strong>Philippe Dumon</strong>, est <em>« trouvée morte et écrasée sous la voiture qui a renversé dans un bois situé sur la paroisse de Chamesson »</em> (<span class="plain-ref">sépulture n° 672</span>). Philippe (fils de <strong>Pierre Dumon</strong>, <em>laboureur et minerois</em>, <code>v. 1703–1777</code>, <span class="plain-ref">sépulture</span>) se remarie sept mois et demi plus tard à Châtillon-sur-Seine (26/01/1784) avec notre ancêtre <strong>Françoise Vachez</strong> (<span class="plain-ref">acte 1784</span>), fille de <strong>Pierre Vachey</strong> et <strong>Magdelaine Robert</strong> (mariés à Buncey le 23/02/1756, <span class="plain-ref">acte 1756</span> — où l&#x27;épouse <strong>sait signer « m robert »</strong>, contrairement à son mari !).</li>
+<li><strong>Un troisième implexe PROUVÉ à Buncey (<code>Vaché × Bornot</code>, <code>20/11/1732</code>)</strong> <em>(prouvé !)</em> — Le baptême de <strong>Pierre Vachey</strong> (<code>20/11/1732</code>, <span class="plain-ref">Buncey 119/005 v39</span>) prouve qu&#x27;il est bien le fils de <strong>Philippe Vaché × Jeanne Bornot</strong> — et donc le frère de <strong>François Vaché</strong> (qui sera parrain de son fils en 1756 et témoin au mariage de sa fille Françoise en 1784) ! Résultat extraordinaire : <strong>Philippe Vaché × Jeanne Bornot</strong> sont <strong>double</strong> ancêtres directs, et <strong>Edme Vaché × Reine Jouvenot</strong> sont <strong>TRIPLE</strong> ancêtres directs !</li>
+<li><strong>Une racine normande désormais PROUVÉE (<code>Beauchamps</code> &amp; <code>Le Mesnil-Amand</code>, Manche <code>50</code> — </strong><code>+12</code> ancêtres G10–G12<strong> !)</strong> <em>(prouvé ! — <strong><code>366</code> personnes</strong>)</em> — Le déblocage des <strong>AD 50</strong> a confirmé de bout en bout l&#x27;origine normande signalée à Époisses (<code>22/07/1770</code>) : <strong>Charlotte Françoise Auvray [Auvrel]</strong> est baptisée à <strong>Beauchamps</strong> le <strong><code>22 novembre 1739</code></strong> (<span class="plain-ref">acte 1739</span>), et y épouse <strong><code>Gabriel Vimond</code></strong> (originaire du <strong>Mesnil-Amand</strong>, fils de feu <strong><code>Henry Vimond × Margueritte Le Lièvre</code></strong>) le <strong><code>7 janvier 1762</code></strong> (<span class="plain-ref">mariage 1762</span>) ! Le mariage de ses parents (<strong><code>François Auvrel [Auvray]</code></strong> bapt. <strong><code>25/01/1702</code></strong>, <span class="plain-ref">baptême 1702</span> <strong><code>× Margueritte Le Prodhomme</code></strong>, bapt. <strong><code>23/01/1698</code></strong>, <span class="plain-ref">baptême 1698</span>, mariés le <strong><code>12 janvier 1728</code></strong>, <span class="plain-ref">mariage 1728</span>) remonte aux <strong>G11</strong> (<code>Pierre Auvrel × Madeleine Bidel</code>, <code>Jullien Le Prodhomme × Jeanne Toutain</code>). <strong>Percée <code>AD 50 V2</code> (<code>28 juin 1699</code>)</strong> : le mariage de <strong><code>Pierre Auvray × Magdeleinne Bidel</code></strong> (<span class="plain-ref">mariage 1699</span>) ouvre <strong><code>+4</code> nouveaux ancêtres G12 <code>prouve</code></strong> : <strong>feu <code>Gilles Auvray × Oline Lucas</code></strong> et <strong><code>Thomas Bidel × Margueritte Corbin</code></strong> ! <em>(Sépulture de <code>Madelaine Bidel</code> le <strong><code>1er–2 mai 1741</code></strong>, ~<code>65</code> ans, <span class="plain-ref">sépulture 1741</span>.)</em> <strong>Détail émouvant</strong> : après <strong><code>48</code> ans de mariage</strong>, <strong><code>Margueritte Le Prodhomme</code></strong> décède le <strong><code>9 mars 1776</code></strong> (~<code>78</code> ans, <span class="plain-ref">haut v43</span>) et son mari <strong><code>François Auvrel</code></strong> la suit <strong><code>5</code> jours plus tard</strong>, le <strong><code>14 mars 1776</code></strong> (~<code>74</code> ans, <span class="plain-ref">bas v43</span>) !</li>
+<li><strong>Piste dramatique du flottage de bois dans le Morvan (<code>4 avril 1699</code>, Saint-Andeux)</strong> <em>(piste à confirmer par filiation)</em> — À Ferrières, <strong>Pierre Requichot</strong> (manouvrier) est inhumé le <code>04/04/1699</code> après avoir <em>« péri misérablement dans la rivière de Rouvray en faisant flotter du bois »</em> (<span class="plain-ref">acte 1699</span>) — sa veuve <strong>Simonne Loison</strong> meurt un an plus tard le <code>21/05/1700</code> (<span class="plain-ref">acte 1700</span>). <em>(Piste non rattachée : mariage Lagneau × Requichot non trouvé à Saint-Andeux/alentours.)</em></li>
+<li><strong>Rencontre inattendue entre deux branches (<code>1746–1749</code>, Bussières 89)</strong> <em>(prouvé)</em> — Au mariage d&#x27;<strong>Edme Robert</strong> (fils du meunier du moulin de Villarnoux) et <strong>Marie Baudouin</strong> (<code>14/11/1746</code>, <span class="plain-ref">acte 1746</span>), signe <strong><code>Mr Pelin</code>, bourgeois à Cussy</strong> ! Et à celui de <strong>Jean Oudaille</strong> (dont le père mourra <em>au château de Presle</em> en 1791) et <strong>Claudine Robert</strong> (<code>28/11/1769</code>, <span class="plain-ref">acte 1769</span>), <strong>tous deux savent signer</strong> ! Dès le <code>17/02/1749</code> (<span class="plain-ref">acte 1749</span>), <strong>Anne Oudaille</strong> épousait un <strong>Sylvestre Lagneau</strong>, reliant les patronymes bien avant Leclerc × Lagneau ! <em>(Entourage aux Ruées : des <code>Voisenat</code> fendeurs de bois.)</em></li>
+<li><strong>Deux frères sabotiers <code>Ternoire</code> × deux <code>Lagneau</code></strong> <em>(à confirmer pour la parenté exacte des épouses)</em> — Nicolas Ternoire épouse Marie-Madeleine Lagneau (&lt; 1864), tandis que Joseph Ternoire (sabotier à Montbard, témoin de Nicolas en 1865) et Marie Lagneau déclarent la naissance de Lazare-Émile le 5 avril 1863 (<span class="plain-ref">acte 1863</span>).</li>
+<li><strong>Du Grand Broc à Cussey-les-Forges, Mouilleron et Chalancey (<code>1661–1763</code>)</strong> <em>(prouvé ! — <strong><code>+19</code> ancêtres G10–G13</strong>)</em> — <strong>Anne Baudouin</strong> naît le <code>14 avril 1762</code> (baptisée le 15, <span class="plain-ref">acte 1762</span>) à la métairie du <strong>Grand Broc</strong> (Grancey-le-Château), après son frère aîné <strong>Jean</strong> (<code>18 juillet 1760</code>, <span class="plain-ref">acte 1760</span>). Le mariage de ses parents <strong><code>Valère Baudouin × Anne Grivotet</code></strong> (<code>29 octobre 1754</code>, <strong>Cussey-les-Forges</strong>, <span class="plain-ref">acte 1754</span>) relie son parrain à son grand-père paternel <strong>Nicolas Baudouin</strong> (fermier de la Seigneurie de Grancey, <code>1758–1763</code>) × <strong>Nicole Roy</strong> (<code>24/10/1703</code>, <span class="plain-ref">Chalancey <code>E dépôt 2421</code> v19</span>) — mariés le <strong><code>29 janvier 1726</code></strong> à <strong>Musseau (52)</strong> (<span class="plain-ref">acte 1726</span>) ! Le baptême de <strong>Valère Baudouin</strong> (<code>1er–2 janvier 1727</code>, <span class="plain-ref">acte 1727</span>) révèle l&#x27;origine de son rare prénom : son parrain <strong>Valère Voituret</strong>, <em>recteur du collège de Chalancey</em> ! Les <strong>G11 <code>Baudouin</code> &amp; <code>Roy</code></strong> puis les <strong>G12–G13 <code>Baudouin</code>, <code>Parmain</code>, <code>Viard</code> &amp; <code>Thibault</code></strong> sont désormais prouvés : <strong>Claude Baudouin</strong> (laboureur à <strong>Mouilleron</strong>, <code>v. 1670 – 16/09/1725</code>, <span class="plain-ref">sépulture 1725</span>, inhumé quelques jours après son fils <code>Jean</code>, <span class="plain-ref">haut v322</span>) <strong>× Margueritte Parmain</strong> (baptisée le <strong><code>2 janvier 1663</code></strong> à Musseau, <span class="plain-ref">baptême 1663</span> – <code>16/03/1734</code>, <span class="plain-ref">acte 1734</span>, acte signé <em>Moniot, vicaire de Lamargelle</em>), <strong>mariés le <code>15 janvier 1689</code> à Musseau</strong> <em>(date corrigée du <code>14</code> au <code>15</code> après relecture HD, <span class="plain-ref">acte 1689</span>)</em>, fils de <strong>François Baudouin</strong> (<code>v. 1635 – 22/04/1695</code>, ~<code>60 ans</code>, <span class="plain-ref">sépulture 1695</span>) <strong>× Léonarde Cornetet</strong> (<code>v. 1639 – 28/01/1729</code>, <strong>doyenne nonagénaire à ~<code>90 ans</code> !</strong>, <span class="plain-ref">sépulture 1729</span>) et de <strong>Jean Parmain</strong> (<em>laboureur à Mouilleron</em>) <strong>× Margueritte Viard</strong> — <strong>mariés dès le <code>7 juin 1661</code> à Musseau</strong> (<span class="plain-ref">mariage 1661</span> — 2e plus ancien acte de mariage lu dans tout l&#x27;arbre !), ouvrant <strong><code>+4</code> ancêtres G13 <code>prouve</code></strong> : feu <strong><code>Michel Parmain × Catherine Monjarde</code></strong> (avec <strong><code>Me Nicolas Monjarde, juge de la juridiction de Musseau</code></strong> et <code>Jean Monjarde</code>, oncle de Jean Parmain) et feu <strong><code>Me Anthoine Viard × Nesme Aubeloy</code></strong> <em>(orthographe <code>aubeloy</code> vérifiée en zoom <code>200 %</code>, variante locale <code>Aubelot</code> attestée en <code>1653</code>, <code>1655</code>, <code>1689</code> ; avec <strong><code>Me Denys Viard, greffier</code></strong>, frère de Margueritte)</em>. Les deux familles s&#x27;unissent une <strong>seconde fois le <code>26 avril 1695</code></strong> (<strong><code>Eusèbe Parmain × Anne Baudouin</code></strong>, <span class="plain-ref">acte 1695</span>, lapsus du curé « fils » pour « fille ») ! Et à <strong>Chalancey</strong>, <strong>Claude Roy</strong> (cordonnier, <strong>veuf de <code>Nicolle Longuard</code></strong> † <code>23/05/1696</code>, ~<code>23 ans</code> — <strong>ce 1er mariage explique la dispense du 3e degré d&#x27;affinité</strong> de <code>1700</code> !) épouse <strong>Magdelaine Thibault</strong> (<code>° 02/05/1673</code>, bapt. le <code>03</code>, fille de <strong><code>Jean Thibault</code></strong>, <code>v. 1641–11/01/1677</code>, <strong><code>21e</code> ancêtre inhumé dans l&#x27;église</strong>, <span class="plain-ref">sépulture 1677</span> <strong><code>× Jeanne Coyturet</code></strong> — leur fille posthume <strong><code>Anne Thibaut</code></strong> est baptisée le <code>30/09/1677</code>, <span class="plain-ref">baptême posthume</span> ! — et filleule du cuisinier de <strong><code>Mr le Marquis de Thiange</code></strong>, <span class="plain-ref">baptême 1673</span>) le <strong><code>4 mai 1700</code></strong> (<span class="plain-ref">acte 1700</span>) ! Côté maternel : <strong>Jean Grivotet × Gertrude Aubertot</strong> (<code>19/02/1726</code>, fille de <strong>Michel Aubertot × Marie Reveüil</strong>, <span class="plain-ref">acte 1728</span>).</li>
+<li><strong>Lignée directe <code>VAUTROT</code> débloquée jusqu&#x27;en <code>1654</code> (<code>Maistre Estienne Vaultereau × Françoise Monnyot</code>, <code>Grancey-le-Château</code>)</strong> <em>(prouvé ! — <code>+16</code> ancêtres G8–G12)</em> — Le décès de <strong>Jeanne Marie Vautrot</strong> (<code>27/11/1864</code>, Beneuvre, <span class="plain-ref">acte 1864</span>), déclaré par son fils <strong>Nicolas Vautrot</strong> (<code>52 ans</code>, cantonnier rue Vollory), la rattache au jour près à son baptême à <strong>Busserotte-et-Montenaille</strong> (<code>12/07/1785</code>, <span class="plain-ref">acte 1785</span>) : fille de <strong>François Vautrot</strong> (<code>~1754–1757</code> à Bure – <code>02/01/1821</code> à Laforêt, Terrefondrée, <span class="plain-ref">acte 1821</span>) et <strong>Françoise Lupin</strong> (avec un <strong>L</strong>, non <em>Dupin</em> ! ; homonyme <code>Donot</code> de 1809 écartée). À leur mariage (<code>09/01/1781</code>, <strong>Bussières</strong>, <span class="plain-ref">acte 1781</span>), <strong>Germain Grivotet</strong> (drapier à Busserotte) est témoin — reliant <code>Vautrot</code> et <code>Grivotet</code> <strong>56 ans avant</strong> <code>Nicolas Vautrot × Jeanne Viard</code> (<code>1837</code>) ! En remontant : <strong><code>Jacques Vautrot</code></strong> (<code>15/10/1722</code>) <strong><code>× Jeanne Rouget</code></strong> (<code>11/02/1726</code>, baptisée par <strong><code>Rouget curé</code></strong> ! ; m. <code>28/11/1747</code> <strong>Villecomte</strong>, <span class="plain-ref">acte 1747</span>) → <strong><code>Jean Vautrot</code></strong> (<code>nov. 1686 – 06/07/1750</code>, <span class="plain-ref">baptême 1686</span>) <strong><code>× Louise Masson</code></strong> (m. <code>05/02/1715</code> Bussières, témoin <strong><code>Me Pierre Audra</code></strong>, chirurgien, <span class="plain-ref">acte 1715</span>) → <strong><code>Germain Vautrot</code></strong> (<code>25/03/1654</code>, <span class="plain-ref">baptême 1654</span>) <strong><code>× Marguerite Galidier [Gaudier]</code></strong> et <strong><code>Michel Masson × Nicole Vautrin</code></strong> → *<em><code>Maistre Estienne Vaulthereau</code> (<code>† 30/03/1658</code>, inhumé dans l&#x27;église Saint-Germain de Grancey-le-Château avec fondation d&#x27;un </em>Libera<em> tous les dimanches devant le grand Crucifix, <span class="plain-ref">sépulture 1658</span>) × Françoise Monnyot<code><strong> (</strong>G12<strong>, </code>Grancey-le-Château<code>, parrain </strong></code>honneste personne Maistre Germain Monnyot<code>, marchand à Chalancey [52]</em><em> — même village berceau que les </code>Baudouin<code> !). </em>(Anomalie de </code>1813<code> notée avec transparence : « Nicolas Vautrot père de l&#x27;accouchée », </code>0<code> décès </code>Nicolas Vautrot<code> dans les TD de Terrefondrée </code>1813–1852`.)*</li>
+<li><strong>Un mariage de sœur débloque deux nouveaux ancêtres G13 à Cussy-les-Forges (<code>15 juin 1677</code>)</strong> <em>(prouvé ! — <strong><code>307</code> personnes au total, <code>19</code> en G13</strong>)</em> — L&#x27;acte de mariage d&#x27;<strong>André de Soilly × Françoise Baillat</strong> (<span class="plain-ref">Cussy-les-Forges <code>5 Mi 351/5</code> v18</span>) cite comme témoins <strong>Catherine Baillat</strong> (« sœur » de la mariée) et son mari <strong>François Guettard</strong> (« beau-frère ») : les parents <strong>G13</strong> de <strong>Catherine Baillot [Baillat]</strong> sont ainsi prouvés — <strong>feu <code>Jean Baillat dit Lachaume</code> × <code>Claudine Bornin</code></strong> ! <em>(Relecture directe d&#x27;AD 89 Vague 17, confirmant aussi que le mariage <strong><code>Louis Sageat × Barbe Guettard</code></strong> a eu lieu le <strong><code>21 février 1702</code></strong> et non le <code>28</code>, et que le notaire royal de <code>1699</code> est bien <strong><code>Me Jean Pelin</code></strong>, déjà compté parmi les <code>19</code> inhumations dans l&#x27;église.)</em></li>
+<li><strong>Racines confirmées à Salives (21) : <code>Montarmet</code> &amp; <code>Larçon</code> (<code>1716–1724</code>)</strong> <em>(prouvé)</em> — Le registre paroissial de <strong>Salives (<code>579/001</code>)</strong> atteste le baptême d&#x27;<strong>Antoine Voisot</strong> le <strong><code>8 février 1724</code></strong> à Montarmet (<span class="plain-ref">acte 1724</span>) et celui de <strong>Blaise Deschamps</strong> les <strong><code>16–17 janvier 1716</code></strong> à Larçon, fils de <strong><code>Claude Deschamps × Jeanne Estivalet</code></strong> (<span class="plain-ref">acte 1716</span>).</li>
+<li><strong>Explosion <code>Chamoux</code> &amp; <code>Lapalus</code> en Saône-et-Loire &amp; Allier (<code>1780–1881</code>)</strong> <em>(prouvé ! — <strong><code>+28</code> ancêtres G5–G8, <code>350</code> personnes !</strong>)</em> — Le déblocage des <strong>AD 71</strong> a ouvert d&#x27;un seul coup les <strong>deux</strong> branches maternelles restées longtemps bloquées !</li>
+<ul>
+<li><strong>Côté <code>Chamoux / Simonin</code></strong> : <strong>Étienne Chamoux</strong> est né le <strong><code>1er avril 1839</code></strong> au <strong>Bouchaud (Allier, 03)</strong>, fils de <strong>feu <code>Jean Chamoux</code></strong> (<code>† 06/12/1846</code>) <strong><code>× Anne Bourachot</code></strong> ; il épouse <strong>Claudine Simonin</strong> (<code>12/12/1847</code> Vindecy, <span class="plain-ref">acte 1847</span>) le <strong><code>7 février 1869</code></strong> à Vindecy (contrat <code>Me Cortet</code>, Marcigny, <span class="plain-ref">mariage 1869</span>). Surprise majeure au mariage des parents de Claudine (<strong><code>Jean Simonin × Marie Anne Lépinasse</code></strong>, <code>2 juillet 1844</code>, <span class="plain-ref">acte 1844</span>) : la mère de Jean Simonin (né à <strong>Avrilly, 03</strong> en <code>1816</code>) s&#x27;appelle <strong><code>Françoise Chamoux</code></strong> (<code>† 14/01/1829</code>) — <strong>piste passionnante d&#x27;implexe / cousinage <code>Chamoux</code> dans l&#x27;Allier !</strong> <em>(Et <code>Humbert Lépinasse</code>, tisserand à Vindecy, × <code>Nicolle Frayot</code>, <span class="plain-ref">acte 1820</span>.)</em></li>
+<li><strong>Côté <code>Lapalus / Burillier / Vallet</code></strong> : <strong>Catherine Lapalus</strong> (<code>19/02/1881</code> Verosvres, <span class="plain-ref">acte 1881</span>) est désormais <strong>100 % prouvée</strong> fille de <strong>Joseph Lapalus</strong> (<code>22/11/1850</code> Verosvres, <span class="plain-ref">acte 1850</span>) <strong><code>× Jeanne Burillier</code></strong> (<code>30/05/1848</code> Beaubery, <span class="plain-ref">acte 1848</span> ; m. <code>24/02/1876</code>, <span class="plain-ref">mariage 1876</span>) ! <strong>Dominique Lapalus</strong> (<em>meunier</em>, <code>° 27/06/1818</code> à <strong>Dompierre-les-Ormes</strong>, <span class="plain-ref">acte 1818</span>) <strong><code>× Marie Vallet</code></strong> (<code>° 27/04/1823</code> Meulin ; m. <code>08/02/1847</code>, <span class="plain-ref">acte 1847</span>) descend de <strong><code>Nicolas Lapalu</code></strong> (<strong><code>« militaire Retiré avec pension »</code> puis <code>garde champêtre</code></strong>, <code>° 07/10/1786</code> Verosvres, <span class="plain-ref">baptême 1786</span>, <strong>marié le <code>8 avril 1815</code> pendant les Cent-Jours !</strong>, <span class="plain-ref">acte 1815</span>) <strong><code>× Antoinette Lapalu</code></strong> (<code>° 04/01/1790</code> Suin, <span class="plain-ref">baptême 1790</span>) → <strong><code>Joseph Lapalus × Margueritte Large</code></strong> et <strong><code>Claude Lapalus × Antoinette Goyard</code></strong> (fille de <strong><code>Antoine Goyard × Antoinette Chanus</code></strong>, fermier à Verosvres !). Côté <code>Vallet / Bouquin</code> (<code>Meulin</code>) : <code>Claude Vallet</code> (<code>° 28/07/1781</code>) <strong><code>× Antoinette Bouquin</code></strong> (<code>° 22/03/1782</code>, m. <code>17/02/1805</code>, <span class="plain-ref">mariage 1805</span>) → <strong><code>Jacques Vallet × Françoise Augayet [Goyat]</code></strong> et <strong><code>Jacques Bouquin × Louise Roly [Rolly]</code></strong>. Côté maternel (<code>Ozolles</code>) : <strong>Jean Marie Burillier</strong> (<code>° 30/01/1810</code>, <span class="plain-ref">naissance 1810</span>, sabotier – <code>13/05/1867</code>, <span class="plain-ref">décès 1867</span>) <strong><code>× Jeanne Fénéon [Finion / Finéaud]</code></strong> (<code>° 06/05/1816</code>, <span class="plain-ref">naissance 1816</span> ; m. <code>04/01/1841</code>, <span class="plain-ref">mariage 1841</span>) → <strong><code>Antoine Burillier × Benoîte Rondot</code></strong> <em>(corrige le « Chrétien » erroné de <code>1867</code> !)</em> et <strong><code>Antoine Fénéon × Jeanne-Marie Rajaud [Rayond]</code></strong>.</li>
+</ul>
+</ul>
+<hr>
+<h2 id="5-comprendre-les-implexes-branche-vautrot--foyer-de-buncey">5. Comprendre les implexes (branche Vautrot — foyer de Buncey)</h2>
+<h3 id="qu-est-ce-qu-un-implexe">Qu’est-ce qu’un implexe ?</h3>
+<p>En théorie, à chaque génération qu’on remonte, le nombre d’ancêtres <strong>double</strong> : <code>2</code> parents (<code>G2</code>), <code>4</code> grands-parents (<code>G3</code>), <code>8</code> arrière-grands-parents (<code>G4</code>)… et déjà <strong><code>4 096</code></strong> cases théoriques à la génération <code>G13</code> !</p>
+<p>Mais dans un village rural bourguignon de quelques centaines d’habitants comme <strong>Buncey (Côte-d’Or)</strong>, tout le monde finissait par se marier dans le même cercle de familles. Lorsque <strong>deux cousins</strong> s’épousent, leurs ancêtres communs apparaissent <strong>plusieurs fois</strong> dans l’arbre à des endroits différents : c’est ce qu’on appelle un <strong>implexe</strong> (ou <em>effondrement du pedigree</em>).</p>
+<p>À l’époque, l’Église vérifiait ces liens de parenté : dès qu’il existait une consanguinité proche (au 3e ou 4e degré), les mariés devaient obtenir une <strong>dispense de l’évêque de Langres</strong> — de véritables cadeaux pour les généalogistes, car elles prouvent les parentés !</p>
+<h3 id="les-chiffres-exacts-dans-la-branche-chamoux-vautrot">Les chiffres exacts dans la branche Chamoux / Vautrot</h3>
+<ul>
+<li><strong><code>12</code> ancêtres uniques</strong> apparaissent plusieurs fois dans l’arbre maternel (tous concentrés dans le foyer de <strong>Buncey</strong>).</li>
+<li>Ils occupent ensemble <strong><code>26</code> cases Sosa</strong> au lieu de <code>12</code> — soit <strong><code>14</code> doublons ou triplons</strong> !</li>
+<li>Tous les chemins descendent et se rejoignent chez <strong><code>Augustine Dumont</code> (<code>G5</code>)</strong>, la mère d’<strong><code>Astère Vautrot</code> (<code>G4</code>)</strong>, via ses parents <strong><code>Georges Dumont × Antoinette Monin</code> (<code>G6</code>)</strong>.</li>
+</ul>
+<h3 id="schéma-simplifié-des-3-boucles-d-implexes-prouvées">Schéma simplifié des 3 boucles d’implexes prouvées</h3>
+<pre class="diagram"><code>  [BOUCLE 1 — ×3]  Edme Vaché × Reine Jouvenot (G11 / G12)
+                      ├──► Philippe Vaché × Jeanne Bornot  ──┐  [BOUCLE 2 — ×2]
+                      │     ├──► Pierre Vachey (G9)          │   (G10 / G11)
+                      │     │     └──► Françoise Vachey (G8) │
+                      │     │           └──► André Dumont    │
+                      │     │                 └──► Georges Dumont (G6)
+                      │     └──► François Vaché (G10)        │        │
+                      │           └──► Christine Vachey (G9) │        │
+                      │                 └──► Philibert Durand (G8)    │
+                      │                       └──► Jeanne Durand (G7) │
+                      └──► Nicolas Vaché (G11)               │        │
+                            └──► Pierre Vachey (G10)         │        │
+                                  └──► Nicolas Vachey (G9)   │        │
+                                        └──► Jeanne Vachey ──┘        │
+                                                                      ▼
+  [BOUCLE 3 — ×2]  Nicolas Durand × Antoinette Marcelat (G12)   Augustine Dumont (G5)
+                      ├──► Nicolle Durand (G11) ──► Marie Treuffet ──► Nicolas Vachey (G9)
+                      └──► Jean Durand (G11)    ──► Nicole Durand  ──► Anne Lalouet   (G9)
+                                                         └──► convergent chez Jeanne Vachey (G8)
+                                                              ──► Jeanne Durand (G7)
+                                                              ──► Antoinette Monin (G6)
+                                                              ──► Augustine Dumont (G5)</code></pre>
+<h3 id="le-détail-des-3-nuds-de-convergence-prouvés">Le détail des 3 nœuds de convergence prouvés</h3>
+<ul class="num-list">
+<li><span class="num-badge">1</span> <strong>Boucle <code>Philippe Vaché × Jeanne Bornot</code> (<code>m. 21/02/1713</code> à Buncey) — ×2 (<code>G10</code> &amp; <code>G11</code>)</strong></li>
+</ul>
+<p>Leurs <strong>deux fils</strong>, <strong><code>Pierre Vachey</code></strong> (bapt. <code>20/11/1732</code>) et <strong><code>François Vaché</code></strong>, sont tous deux nos ancêtres directs !</p>
+<ul>
+<ul>
+<li><em>Chemin 1 (<code>G10</code>)</em> : <code>Eugène × Denise → Denise → Astère → Augustine Dumont → Georges Dumont → André Dumont → Françoise Vachey → Pierre Vachey → Philippe Vaché &amp; Jeanne Bornot</code>.  </li>
+<li><em>Chemin 2 (<code>G11</code>)</em> : <code>Eugène × Denise → Denise → Astère → Augustine Dumont → Antoinette Monin → Jeanne Durand → Philibert Durand → Christine Vachey → François Vaché → Philippe Vaché &amp; Jeanne Bornot</code>.  </li>
+</ul>
+</ul>
+<p><em>Conséquence automatique : les <strong><code>6</code> ascendants directs de Jeanne Bornot</strong> (<code>Bornot / Comprisot / Siredey / Brenost</code>) se retrouvent eux aussi en double !</em></p>
+<ul class="num-list">
+<li><span class="num-badge">2</span> <strong>Boucle <code>Edme Vaché × Reine Jouvenot</code> — ×3 (<code>G11</code> &amp; <code>G12 ×2</code>)</strong></li>
+</ul>
+<p>Ils apparaissent <strong>trois fois</strong> dans l’arbre !</p>
+<ul>
+<ul>
+<li><em>Chemins 1 &amp; 2</em> : hérités deux fois via leur fils <strong><code>Philippe Vaché</code></strong> (<code>G10</code> et <code>G11</code>, ci-dessus).  </li>
+<li><em>Chemin 3 (<code>G12</code>)</em> : hérité une 3e fois via son frère <strong><code>Nicolas Vaché</code></strong> (<code>G11</code>) → <code>Pierre Vachey (G10)</code> → <code>Nicolas Vachey (G9)</code> → <code>Jeanne Vachey (G8)</code> → <code>Jeanne Durand (G7)</code> → <code>Antoinette Monin (G6)</code> → <code>Augustine Dumont (G5)</code>.  </li>
+</ul>
+</ul>
+<p><em>C’est cette proximité répétée qui a nécessité <strong>trois dispenses de consanguinité de Langres</strong> (<code>1733</code>, <code>1752</code>, <code>1764</code>).</em></p>
+<ul class="num-list">
+<li><span class="num-badge">3</span> <strong>Boucle <code>Nicolas Durand × Antoinette Marcelat</code> — ×2 (<code>G12 ×2</code>)</strong></li>
+</ul>
+<p>Leurs <strong>deux enfants</strong>, <strong><code>Nicolle Durand</code></strong> (<code>m. 26/02/1702</code> à <code>Edme Treuffet</code>) et <strong><code>Jean Durand</code></strong> (<code>m. 07/02/1702</code> à <code>Jeanne Larré</code>) — mariés à <code>19</code> jours d’intervalle sur la même double page du registre de Buncey ! — se rejoignent huit générations plus bas chez <strong><code>Jeanne Vachey</code> (<code>G8</code>)</strong> :</p>
+<ul>
+<ul>
+<li><em>Chemin 1 (<code>G12</code>)</em> : <code>… → Jeanne Vachey (G8) → Nicolas Vachey (G9) → Marie Treuffet (G10) → Nicolle Durand (G11) → Nicolas Durand &amp; Antoinette Marcelat</code>.  </li>
+<li><em>Chemin 2 (<code>G12</code>)</em> : <code>… → Jeanne Vachey (G8) → Anne Lalouet (G9) → Nicole Durand (G10) → Jean Durand (G11) → Nicolas Durand &amp; Antoinette Marcelat</code>.</li>
+</ul>
+</ul>
+<h3 id="tableau-récapitulatif-des-12-ancêtres-en-implexe">Tableau récapitulatif des <code>12</code> ancêtres en implexe</h3>
+<div class="tbl-wrap"><table>
+<thead><tr><th>Ancêtre</th><th>Apparitions</th><th>Générations</th><th>Origine de la boucle</th></tr></thead>
+<tbody>
+<tr><td><strong>Edme Vaché</strong></td><td><strong>×3</strong></td><td><code>G11</code>, <code>G12</code>, <code>G12</code></td><td>Nœud principal (<code>Philippe Vaché</code> ×2 + <code>Nicolas Vaché</code> ×1)</td></tr>
+<tr><td><strong>Reine Jouvenot</strong></td><td><strong>×3</strong></td><td><code>G11</code>, <code>G12</code>, <code>G12</code></td><td>Nœud principal (<code>Philippe Vaché</code> ×2 + <code>Nicolas Vaché</code> ×1)</td></tr>
+<tr><td><strong>Philippe Vaché</strong></td><td><strong>×2</strong></td><td><code>G10</code>, <code>G11</code></td><td>Nœud de convergence (<code>Pierre Vachey</code> + <code>François Vaché</code>)</td></tr>
+<tr><td><strong>Jeanne Bornot</strong></td><td><strong>×2</strong></td><td><code>G10</code>, <code>G11</code></td><td>Nœud de convergence (<code>Pierre Vachey</code> + <code>François Vaché</code>)</td></tr>
+<tr><td><strong>Nicolas Durand</strong></td><td><strong>×2</strong></td><td><code>G12</code>, <code>G12</code></td><td>Nœud de convergence (<code>Nicolle Durand</code> + <code>Jean Durand</code>, <code>1702</code>)</td></tr>
+<tr><td><strong>Antoinette Marcelat</strong></td><td><strong>×2</strong></td><td><code>G12</code>, <code>G12</code></td><td>Nœud de convergence (<code>Nicolle Durand</code> + <code>Jean Durand</code>, <code>1702</code>)</td></tr>
+<tr><td><strong>Germain Bornot</strong></td><td>×2</td><td><code>G11</code>, <code>G12</code></td><td>Hérité (père de Jeanne Bornot)</td></tr>
+<tr><td><strong>Marie Siredey</strong></td><td>×2</td><td><code>G11</code>, <code>G12</code></td><td>Hérité (mère de Jeanne Bornot)</td></tr>
+<tr><td><strong>Jean Bornot</strong></td><td>×2</td><td><code>G12</code>, <code>G13</code></td><td>Hérité (grand-père paternel de Jeanne Bornot)</td></tr>
+<tr><td><strong>Marguerite Comprisot</strong></td><td>×2</td><td><code>G12</code>, <code>G13</code></td><td>Hérité (grand-mère paternelle de Jeanne Bornot)</td></tr>
+<tr><td><strong>Claude Siredey</strong></td><td>×2</td><td><code>G12</code>, <code>G13</code></td><td>Hérité (grand-père maternel de Jeanne Bornot)</td></tr>
+<tr><td><strong>Marie Brenost</strong></td><td>×2</td><td><code>G12</code>, <code>G13</code></td><td>Hérité (grand-mère maternelle de Jeanne Bornot)</td></tr>
+</tbody></table></div>
+<blockquote><em>Astuce : vous pouvez aussi visualiser cette explication sur une diapositive dédiée dans le <a href="presentation.html">livret de présentation familiale</a> !</em></blockquote>
+<hr>
+<p><strong><a href="arbre.html">Ouvrir l&#x27;arbre généalogique complet</a></strong> · <a href="carte.html">Carte interactive des aïeux</a> · <a href="presentation.html">Livret de présentation familiale</a></p>
+  </article>
+  <p class="foot-note">Édition familiale partagée — personnes vivantes volontairement masquées · Non indexée sur les moteurs de recherche.</p>
+</main>
+</body>
+</html>
